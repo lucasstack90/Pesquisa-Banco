@@ -2,6 +2,9 @@
 
 Este documento apresenta métodos de conexão ao MySQL em diferentes linguagens, complementando o estudo de PHP.
 
+
+![Gráfico de Barras - Médias por Marca](imagem/img.png)
+
 ## PHP
 *(Conteúdo visto em aula)*
 
