@@ -1,4 +1,4 @@
-# Pesquisa: Como conectar 3 linguagens a um banco de dados
+# 🔍Pesquisa: Como conectar 3 linguagens a um banco de dados
 
 Este documento apresenta métodos de conexão ao MySQL em diferentes linguagens, complementando o estudo de PHP.
 
